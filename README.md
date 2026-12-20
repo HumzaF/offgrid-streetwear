@@ -1,4 +1,4 @@
-# OFFGRID — Streetwear Showcase
+# OFFGRID Streetwear Showcase
 IICT Lab 14 Open Ended Lab | Product Showcase E-commerce Site
 
 ## Project description
