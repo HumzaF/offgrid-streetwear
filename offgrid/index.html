@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OFFGRID | Streetwear</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .hero h1 {
+            letter-spacing: -0.06em;
+        }
+
+        .contact h2 {
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a class="logo" href="#home">OFFGRID.</a>
+
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#collection">Collection</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <span id="bag" aria-live="polite">Bag (0)</span>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div>
+                <p class="eyebrow">DROP 01 / EVERYDAY UNIFORM</p>
+                <h1>Wear it.<br>Own it.</h1>
+                <p>Relaxed silhouettes. Everyday essentials. No rules.</p>
+                <a class="cta" href="#collection">Explore collection →</a>
+            </div>
+
+            <img src="assets/images/hero.svg"
+                 alt="Illustration of oversized streetwear hoodie">
+        </section>
+
+        <section id="collection">
+            <p class="eyebrow">THE FIRST DROP</p>
+            <h2>Built for the everyday.</h2>
+
+            <div class="filters" aria-label="Filter products">
+                <button class="active" data-filter="all" aria-pressed="true">All</button>
+                <button data-filter="tops" aria-pressed="false">Tops</button>
+                <button data-filter="bottoms" aria-pressed="false">Bottoms</button>
+            </div>
+
+            <div class="products">
+
+                <article data-category="tops">
+                    <img src="assets/images/tee.svg" alt="Cream oversized T-shirt">
+                    <h3>Essential Oversized Tee</h3>
+                    <p>Relaxed fit with a clean, minimal finish.</p>
+                    <strong>PKR 2,490</strong>
+                    <button class="add" data-name="Essential Oversized Tee">
+                        Add to bag
+                    </button>
+                </article>
+
+                <article data-category="tops">
+                    <img src="assets/images/hoodie.svg" alt="Charcoal hoodie">
+                    <h3>After Hours Hoodie</h3>
+                    <p>A roomy silhouette for cooler days.</p>
+                    <strong>PKR 4,990</strong>
+                    <button class="add" data-name="After Hours Hoodie">
+                        Add to bag
+                    </button>
+                </article>
+
+                <article data-category="bottoms">
+                    <img src="assets/images/jeans.svg" alt="Blue wide-leg jeans">
+                    <h3>Wide Leg Denim</h3>
+                    <p>Loose straight legs and a classic washed look.</p>
+                    <strong>PKR 5,490</strong>
+                    <button class="add" data-name="Wide Leg Denim">
+                        Add to bag
+                    </button>
+                </article>
+
+            </div>
+
+            <p id="bag-status" role="status"></p>
+            <button id="clear-bag">Clear bag</button>
+        </section>
+
+        <section id="about" class="about">
+            <p class="eyebrow">OUR STORY</p>
+            <h2>Outside the ordinary.</h2>
+
+            <p>
+                OFFGRID is a concept streetwear label inspired by
+                individuality, city life and effortless style.
+                We believe getting dressed should feel like being yourself.
+            </p>
+
+            <p style="font-weight:700; letter-spacing:0.12em;">
+                LESS NOISE. MORE YOU.
+            </p>
+        </section>
+
+        <section id="contact" class="contact">
+
+            <div>
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h2>Talk to us.</h2>
+                <p>
+                    Questions about sizing, collections or collaborations?
+                    Send us a message.
+                </p>
+                <p>Karachi, Pakistan · Concept brand</p>
+            </div>
+
+            <form id="contact-form" novalidate>
+
+                <label for="name">Name</label>
+                <input id="name" name="name"
+                       required placeholder="Your name">
+
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email"
+                       required placeholder="you@example.com">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message"
+                          required minlength="10"
+                          placeholder="How can we help?"></textarea>
+
+                <button class="cta" type="submit">
+                    Submit message
+                </button>
+
+                <p id="form-status" role="status"></p>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <strong>OFFGRID.</strong>
+        <p>© 2026 OFFGRID. Student concept project.</p>
+        <a href="#home">Back to top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

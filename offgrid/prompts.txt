@@ -1,0 +1,10 @@
+OFFGRID — AI PROMPT DOCUMENTATION
+Tool: ChatGPT
+1. Brand identity prompt: Create a fictional modern streetwear brand for a student product showcase website. Provide a short name, tagline and a minimal black, white and neutral visual identity.
+Result: OFFGRID. Wear it. Own it. A neutral palette and relaxed streetwear concept.
+2. Section content prompt: Write concise hero, collection, about and contact section headings and body copy for OFFGRID. Use a confident, approachable tone and short sentences.
+Result: Wear it. Own it.; Built for the everyday.; Outside the ordinary.; Talk to us. Supporting copy appears in index.html.
+3. Product descriptions prompt: Create three fictional streetwear products (oversized tee, hoodie and wide-leg denim), each with a short description and illustrative price in Pakistani rupees. Avoid unsupported material claims.
+Result: Essential Oversized Tee (PKR 2,490), After Hours Hoodie (PKR 4,990), Wide Leg Denim (PKR 5,490). Descriptions appear in the collection.
+4. Contact details prompt: Write inviting contact section copy for a fictional Karachi streetwear brand. Do not invent real phone numbers, addresses or email accounts. Make the contact form demonstration status clear.
+Result: Karachi, Pakistan; invitation to ask about sizing, collections and collaborations; a local validation-only form.
